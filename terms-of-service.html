@@ -115,20 +115,20 @@
     <div class="icon">📄</div>
     <h1>Terms of Service</h1>
     <div class="meta">🤖 <b>Bot:</b> Zimowy Guard</div>
-    <div class="meta">🧩 <b>Modules covered:</b> Community &amp; Security Features, Partnership System &amp; Ticket System</div>
+    <div class="meta">🧩 <b>Modules covered:</b> Community &amp; Security Features, Partnership System, Ticket System, Activity Statistics, Economy, Levels, Giveaways &amp; Server Management</div>
     <div class="meta">📅 <b>Effective Date:</b> July 8, 2026</div>
-    <div class="meta">🔄 <b>Last Revised:</b> September 13, 2026</div>
+    <div class="meta">🔄 <b>Last Revised:</b> December 17, 2026</div>
   </div>
 
   <div class="intro-box">
-    Zimowy Guard now operates as a single bot combining its original community and server-protection features with the previously separate partnership system and ticket system. By using Zimowy Guard on any Discord server, you agree to the terms below. If you do not agree, please discontinue use of the bot.
+    Zimowy Guard operates as a single bot combining its original community and server-protection features with the partnership system, the ticket system, server activity statistics, an economy with mini-games, levels, giveaways and server-management tools. By using Zimowy Guard on any Discord server, you agree to the terms below. If you do not agree, please discontinue use of the bot.
   </div>
 
   <section>
     <h2>1️⃣ Nature of the Service</h2>
     <div class="card">
       <p class="desc">
-        Zimowy Guard is a Discord bot that combines community engagement features — slash commands, member verification, a riddle/quiz voting system, self-service color roles, and a reputation system — with server protection features, including moderation tools, anti-raid and anti-nuke systems, automated anti-spam detection, and server/user blacklisting; a set of community/utility features: sticky messages, a "Guess the Number" minigame with role rewards and a win leaderboard, a birthday celebration system, and invite tracking; a <b>partnership system</b>, which lets designated "realizators" register partnerships (invite exchanges) with other servers, enforces an activity quota for realizators, and automatically ends partnerships when a partner leaves a server; and a <b>ticket system</b>, which allows users to open private ticket channels with server staff — including for partnership-related requests, advertising, payouts, and rewards — and generates a transcript of the conversation when a ticket is closed. The bot operates exclusively within the Discord server(s) on which it is installed.
+        Zimowy Guard is a Discord bot that combines community engagement features — slash commands (also available with a text prefix), member verification, a riddle/quiz voting system, self-service color roles, and a reputation system — with server protection features, including moderation tools, automatic moderation, anti-raid and anti-nuke systems, automated anti-spam and anti-invite detection, and server/user blacklisting; a set of community/utility features: sticky messages, scheduled announcements, a "Guess the Number" minigame with role rewards and a win leaderboard, a birthday celebration system, invite tracking, and suggestions; <b>server activity statistics</b> (daily message, voice-time, reaction and member join/leave counters); an <b>economy</b> with a virtual server currency, a shop and mini-games; a <b>levels</b> system with XP and reward roles; <b>giveaways and server elections</b>; server-management tools such as automatic roles, self-assignable roles, temporary voice channels, custom commands, automations, welcome/goodbye cards, statistics counter channels and server change logs; a <b>partnership system</b>, which lets designated "realizators" register partnerships (invite exchanges) with other servers, enforces an activity quota for realizators, and automatically ends partnerships when a partner leaves a server; a system for publishing <b>partner advertisements</b>; and a <b>ticket system</b>, which allows users to open private ticket channels with server staff — including for partnership-related requests, advertising, payouts, and rewards — and generates a transcript of the conversation when a ticket is closed. The bot operates exclusively within the Discord server(s) on which it is installed.
       </p>
     </div>
   </section>
@@ -176,7 +176,7 @@
     <h2>6️⃣ Permission-Gated Commands</h2>
     <div class="card">
       <p class="desc">
-        Some slash commands require specific Discord permissions within the channel they are used in. If you lack the required permissions, the command will be blocked and you will be notified accordingly.
+        Some commands require specific Discord permissions or roles within the channel they are used in. Server administrators may also disable individual commands or limit them to selected roles. If you lack the required permissions, the command will be blocked and you will be notified accordingly.
       </p>
     </div>
   </section>
@@ -239,10 +239,12 @@
     <div class="card">
       <ul class="plain">
         <li><span class="emoji">📜</span> Moderation actions taken by staff (kicks, bans, warns, mutes, deleted messages) may be logged, along with the reason and the staff member responsible, for accountability purposes.</li>
+        <li><span class="emoji">⚖️</span> Automatic moderation may assign warning points for rule violations (for example spam, unwanted links or mass mentions) and apply configured penalties once a point threshold is reached.</li>
         <li><span class="emoji">🚨</span> Anti-raid protection may temporarily lock down the server (e.g. slow verification, restrict invites) if an unusually large number of members join in a short period.</li>
         <li><span class="emoji">🛑</span> Anti-nuke protection automatically responds to suspicious, potentially destructive admin-level actions (such as mass channel/role deletion, unauthorized bot additions, or server icon/emoji changes) by removing dangerous permissions, and — depending on server configuration — may kick or ban the account responsible.</li>
         <li><span class="emoji">🚫</span> Automated anti-spam detection may act on accounts that post messages at an abnormal rate or in a repetitive/flooding pattern.</li>
         <li><span class="emoji">⛔</span> The bot owner/staff may add servers or users to an internal blacklist (e.g. to deny partnership requests or restrict access) for rule violations or abuse.</li>
+        <li><span class="emoji">🗂️</span> Server change logs (e.g. deleted and edited messages, member joins and leaves, role and channel changes) may be posted in staff-only log channels to help staff keep the server safe.</li>
       </ul>
       <div class="note">Automated security actions are designed to protect the server and its members. Where a false positive occurs, server staff or the bot owner may reverse the action.</div>
     </div>
@@ -270,26 +272,94 @@
   </section>
 
   <section>
-    <h2>1️⃣4️⃣ Rules of Use</h2>
+    <h2>📈 1️⃣4️⃣ Server Activity Statistics</h2>
     <div class="card">
-      <p class="desc" style="margin-bottom:10px;">The following is prohibited across all modules:</p>
       <ul class="plain">
-        <li><span class="emoji">🚫</span> Exploiting bugs or vulnerabilities in the bot to bypass permission checks, security systems, or voting limits, to gain unauthorized access to tickets/channels, or to unfairly gain guessing-game wins, reward roles, partnership registrations, or reward points</li>
-        <li><span class="emoji">🚫</span> Creating multiple accounts (alt accounts) to vote more than once on the same riddle, to farm reputation points, to farm guesses, to manipulate the invite-tracking system, or to bypass partnership limits or the realizator norm</li>
-        <li><span class="emoji">🚫</span> Attempting to disrupt, spam, or manipulate the verification, voting, moderation, anti-raid/anti-nuke, ticket, or partnership systems, or to impersonate staff roles</li>
-        <li><span class="emoji">🚫</span> Opening tickets in bad faith (spam, abuse, harassment of staff, false reports)</li>
-        <li><span class="emoji">🚫</span> Submitting false or fraudulent birthday information, or fake, expired, or unauthorized invite links to register a partnership</li>
-        <li><span class="emoji">🚫</span> Sharing the content of a ticket transcript outside the server without the consent of the participants, where applicable</li>
-        <li><span class="emoji">🚫</span> Trading reward points or partnership credit outside the mechanisms provided by the bot</li>
-        <li><span class="emoji">🚫</span> Spamming the guessing-game channel outside of normal gameplay</li>
-        <li><span class="emoji">🚫</span> Using the bot for illegal or harmful activities, or in violation of Discord's own Terms of Service</li>
+        <li><span class="emoji">📈</span> The bot keeps daily counters per member and channel: number of messages sent (the content of messages is never read for this purpose or stored), time spent in voice channels (including time muted, deafened, streaming or with a camera on), emoji reactions added, and the number of member joins and leaves. The bot does <b>not</b> track online status or the games members are playing.</li>
+        <li><span class="emoji">🖼️</span> Members can view statistics through the <code>/aktywnosc</code> command (also available with the text prefix) and the "Statistics" context-menu options, including rankings and their own activity profile. Server administrators can also view aggregate statistics in the bot's web panel.</li>
+        <li><span class="emoji">🙈</span> Server administrators may hide selected channels or members with selected roles from the statistics. This only changes what is displayed, not what is counted.</li>
+        <li><span class="emoji">📢</span> Server administrators are responsible for informing their members that activity statistics are collected on their server. Statistics collected earlier by the Zimowy Asystent bot on the same server were transferred to Zimowy Guard on December 17, 2026.</li>
       </ul>
-      <div class="note">Violation of the above rules may result in role removal, vote invalidation, ranking resets, revocation of reward roles or points, ticket closure, revocation of access, partnership/point balance corrections, removal of the realizator role, kicking, banning, blacklisting, or other sanctions determined by the administration of the given server or the bot owner.</div>
     </div>
   </section>
 
   <section>
-    <h2>1️⃣5️⃣ Moderation &amp; Access</h2>
+    <h2>💰 1️⃣5️⃣ Economy &amp; Mini-Games</h2>
+    <div class="card">
+      <ul class="plain">
+        <li><span class="emoji">💰</span> The economy uses a <b>virtual server currency</b> that members earn through activity and commands. It has <b>no monetary value</b>, cannot be bought with or exchanged for real money, and exists only within the server.</li>
+        <li><span class="emoji">🎲</span> Mini-games and games of chance (e.g. casino-style games, coin bets, robbing other members' wallets) use the virtual currency only. No real-money gambling takes place.</li>
+        <li><span class="emoji">🛒</span> Shop items, crafting and the simulated stock market are virtual and carry no value outside the server.</li>
+        <li><span class="emoji">⚖️</span> Server staff may correct, reset or remove balances and items in the event of errors, abuse or exploits.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>⭐ 1️⃣6️⃣ Levels &amp; XP</h2>
+    <div class="card">
+      <ul class="plain">
+        <li><span class="emoji">⭐</span> Members earn XP for messages and time spent in voice channels, level up, and may automatically receive reward roles at set levels. The current level may be shown in the member's nickname.</li>
+        <li><span class="emoji">⚖️</span> XP and levels have no monetary value and may be adjusted, reset or removed by server staff, including in the event of abuse.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>🎉 1️⃣7️⃣ Giveaways &amp; Elections</h2>
+    <div class="card">
+      <ul class="plain">
+        <li><span class="emoji">🎉</span> Members join giveaways with a button. Winners are drawn randomly; selected roles may give extra chances, as shown in the giveaway.</li>
+        <li><span class="emoji">🏆</span> Prizes are provided by the server administration, not by the bot owner. Staff may reroll or cancel a giveaway in the event of errors or abuse.</li>
+        <li><span class="emoji">🗳️</span> In server elections, each member may vote according to the rules shown in the election message; results are counted by the bot.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>🧰 1️⃣8️⃣ Roles, Channels &amp; Automations</h2>
+    <div class="card">
+      <ul class="plain">
+        <li><span class="emoji">🎭</span> The bot may automatically assign roles (e.g. to new members, server boosters, or members displaying the server tag) and lets members choose self-assignable roles via reactions, buttons or menus.</li>
+        <li><span class="emoji">🔊</span> Joining a designated "create" voice channel creates a temporary personal voice channel, which is deleted automatically when it becomes empty.</li>
+        <li><span class="emoji">⚙️</span> Server administrators may configure custom commands, automations that respond to messages, scheduled announcements, sticky messages and welcome/goodbye cards. Their content is the responsibility of the server administration.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>📣 1️⃣9️⃣ Partner Advertisements</h2>
+    <div class="card">
+      <ul class="plain">
+        <li><span class="emoji">📣</span> Partner advertisements are arranged with server staff (e.g. through a ticket). The bot only publishes them, pings them according to the agreed plan, reminds the partner before the end, and removes them when the plan ends.</li>
+        <li><span class="emoji">💳</span> Zimowy Guard does not process any payments. Any arrangements are made directly with the server administration.</li>
+        <li><span class="emoji">🚫</span> Staff may refuse or remove advertisements that break server rules or Discord's Terms of Service.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>2️⃣0️⃣ Rules of Use</h2>
+    <div class="card">
+      <p class="desc" style="margin-bottom:10px;">The following is prohibited across all modules:</p>
+      <ul class="plain">
+        <li><span class="emoji">🚫</span> Exploiting bugs or vulnerabilities in the bot to bypass permission checks, security systems, or voting limits, to gain unauthorized access to tickets/channels, or to unfairly gain guessing-game wins, reward roles, partnership registrations, reward points, virtual currency, XP or giveaway wins</li>
+        <li><span class="emoji">🚫</span> Creating multiple accounts (alt accounts) to vote more than once on the same riddle, to farm reputation points, to farm guesses, virtual currency or XP, to enter giveaways more than once, to manipulate the invite-tracking system, or to bypass partnership limits or the realizator norm</li>
+        <li><span class="emoji">🚫</span> Artificially inflating activity statistics, XP or economy earnings (e.g. sending meaningless messages or idling in voice channels)</li>
+        <li><span class="emoji">🚫</span> Attempting to disrupt, spam, or manipulate the verification, voting, moderation, anti-raid/anti-nuke, ticket, or partnership systems, or to impersonate staff roles</li>
+        <li><span class="emoji">🚫</span> Opening tickets in bad faith (spam, abuse, harassment of staff, false reports)</li>
+        <li><span class="emoji">🚫</span> Submitting false or fraudulent birthday information, or fake, expired, or unauthorized invite links to register a partnership</li>
+        <li><span class="emoji">🚫</span> Sharing the content of a ticket transcript outside the server without the consent of the participants, where applicable</li>
+        <li><span class="emoji">🚫</span> Trading reward points, virtual currency, items or partnership credit for real money, or outside the mechanisms provided by the bot</li>
+        <li><span class="emoji">🚫</span> Spamming the guessing-game channel outside of normal gameplay</li>
+        <li><span class="emoji">🚫</span> Using the bot for illegal or harmful activities, or in violation of Discord's own Terms of Service</li>
+      </ul>
+      <div class="note">Violation of the above rules may result in role removal, vote invalidation, ranking resets, revocation of reward roles or points, removal of virtual currency, items or XP, giveaway disqualification, ticket closure, revocation of access, partnership/point balance corrections, removal of the realizator role, kicking, banning, blacklisting, or other sanctions determined by the administration of the given server or the bot owner.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2️⃣1️⃣ Moderation &amp; Access</h2>
     <div class="card">
       <p class="desc">
         The bot owner reserves the right to restrict, suspend, or blacklist users or servers at any time if misuse is detected.
@@ -298,7 +368,7 @@
   </section>
 
   <section>
-    <h2>1️⃣6️⃣ Service Availability</h2>
+    <h2>2️⃣2️⃣ Service Availability</h2>
     <div class="card">
       <p class="desc">
         The bot is provided "as is," without any guarantee of uninterrupted operation, and may be modified, updated, or discontinued at any time without notice. We are not liable for downtime, data loss caused by technical failure, or interruptions in feature availability resulting from limitations of the Discord platform.
@@ -307,7 +377,7 @@
   </section>
 
   <section>
-    <h2>📌 1️⃣7️⃣ Liability</h2>
+    <h2>📌 2️⃣3️⃣ Liability</h2>
     <div class="card">
       <p class="desc">
         The bot owner is not responsible for any damages or losses caused by the use of the bot, including actions taken by its automated moderation, security, partnership, or ticket systems.
@@ -316,7 +386,7 @@
   </section>
 
   <section>
-    <h2>📊 1️⃣8️⃣ Data &amp; Privacy</h2>
+    <h2>📊 2️⃣4️⃣ Data &amp; Privacy</h2>
     <div class="card">
       <p class="desc">
         Data usage is described in the <a href="index.html" style="color:var(--accent);">Privacy Policy</a>. No unnecessary personal data is collected.
@@ -325,16 +395,19 @@
   </section>
 
   <section>
-    <h2>🔄 1️⃣9️⃣ Changes to These Terms</h2>
+    <h2>🔄 2️⃣5️⃣ Changes to These Terms</h2>
     <div class="card">
       <p class="desc">
         These Terms may be updated at any time. Significant changes will be announced on the server. Continued use of the bot after changes take effect constitutes acceptance of those changes.
+      </p>
+      <p class="desc" style="margin-top:10px;">
+        <b>December 17, 2026:</b> added sections 14–19 (server activity statistics transferred from the Zimowy Asystent bot, economy &amp; mini-games, levels, giveaways &amp; elections, roles/channels/automations, partner advertisements) and updated sections 1, 6, 11 and 20.
       </p>
     </div>
   </section>
 
   <section>
-    <h2>✉️ 2️⃣0️⃣ Contact</h2>
+    <h2>✉️ 2️⃣6️⃣ Contact</h2>
     <div class="card">
       <p class="desc">
         For any questions regarding these Terms, please contact server staff through the ticket system.
@@ -343,7 +416,7 @@
   </section>
 
   <footer>
-    Zimowy Guard — Discord Bot &nbsp;•&nbsp; Last updated: September 13, 2026
+    Zimowy Guard — Discord Bot &nbsp;•&nbsp; Last updated: December 17, 2026
   </footer>
 
 </div>
